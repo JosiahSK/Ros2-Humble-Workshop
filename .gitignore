@@ -1,0 +1,60 @@
+# Git Ignore for ROS 2 Workspace
+# ================================
+
+# ROS 2 build artifacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ROS 2 bag files (can be large)
+*.db3
+*.yaml.bak
+
+# Compiled C/C++ files
+*.o
+*.so
+*.a
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# colcon
+.colcon_install_layout
+COLCON_IGNORE
+
+# ROS 2 generated files
+*.setup.cfg
+
+# Temporary files
+*.tmp
+*.bak
+*.orig
