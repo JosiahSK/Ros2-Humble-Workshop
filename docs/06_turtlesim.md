@@ -193,7 +193,7 @@ ros2 service call /reset std_srvs/srv/Empty {}
 ### Changing pen color
 ```bash
 ros2 service call /turtle1/set_pen turtlesim/srv/SetPen \
-  "{r: 255, g: 0, b: 0, width: 5, off: 0}"
+  "{r: 255, g: 0, b: 0, width: 5, 'off': 0}"
 ```
 This makes the trail **red** and **thick**!
 
